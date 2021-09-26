@@ -30,10 +30,20 @@ pip install -r requirements.txt
 ```
 You're all set!
 
+---
+
 ### File structure
+
+---
 
 ### Contributing
 
+---
+
 ### TODO
 
+---
+
 ### Other
+
+---
