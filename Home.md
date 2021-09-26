@@ -10,23 +10,25 @@ DashMap is an isolated Plot.ly.Dash app wrapped in a parent Flask app. This allo
 - Performance
 - Python infused front end is not ideal.
 
+---
+
 ### Installation
 Set up a virtual environment:
 ```
 python3 -m venv venv
 ```
----
+
 
 Activate the virtual environment:
 ```
 source venv/bin/activate
 ```
----
+
 Install requirements.txt
 ```
 pip install -r requirements.txt
 ```
-Youre all set!
+You're all set!
 
 ### File structure
 
