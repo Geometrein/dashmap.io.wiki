@@ -31,7 +31,10 @@ Install requirements.txt
 ```
 pip install -r requirements.txt
 ```
-You're all set!
+
+Create a .env file with variable "MAPBOX_TOKEN" and assign your [Mapbox](https://docs.mapbox.com/help/getting-started/access-tokens/) token to it. 
+
+You're all set 🚀
 
 ---
 
