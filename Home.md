@@ -42,29 +42,29 @@ You're all set 🚀
 ```
 dashmap.io
 │   README.md
-│   main.py                      # Main app
-│   gunicorn_config.py           # gunicorn configuration file
+│   main.py                       # Main app
+│   gunicorn_config.py            # gunicorn configuration file
 │   requirements.txt
 │   LICENSE
-└───tests                        # Unittests
-│   │   test_basics.txt          # Basic response checks
-└───website                      # Main website  folder
-│   │   __init__.py              # Initializes all apps and cinfigurations 
-│   │   views.py                 # Flask app views
-│   └───dashmap                  # Dash app folder (see below)
-│   └───data                     #  Datasets 
-│   └───static                   #  Static assets for the Flask app
-│   └───templates                #  html templates utilized by Flask 
-│       │   base.html            #  base templates for all pages
-│       │   home.html            #  Home page 
-│       │   support.html         #  Support page
+└───tests                         # Unittests
+│   │   test_basics.txt           # Basic response checks
+└───website                       # Main website  folder
+│   │   __init__.py               # Initialises all apps and configurations 
+│   │   views.py                  # Flask app views
+│   └───dashmap                   # Dash app folder (see below)
+│   └───data                      #  Datasets 
+│   └───static                    #  Static assets for the Flask app
+│   └───templates                 #  html templates utilised by Flask 
+│       │   base.html             #  base templates for all pages
+│       │   home.html             #  Home page 
+│       │   support.html          #  Support page
 
 # Dash app
 └───dashmap                       # Dash app folder
-│    └───assets                   # Staic assets for The Dash app
-│   map.py                        # Initizalizes the Dash app inside flask
-│   map_callbacks.py              # Initizalizes the callbacks for Dash app 
-│   map_graphs.py                 # Initizalizes non-callback generated graphs for dash app
+│    └───assets                   # Static assets for The Dash app
+│   map.py                        # Initialises the Dash app inside flask
+│   map_callbacks.py              # Initialises the callbacks for Dash app 
+│   map_graphs.py                 # Initialises non-callback generated graphs for dash app
 │   map_layout.pyy                # Defines the basic app layout
 ```
 ---
