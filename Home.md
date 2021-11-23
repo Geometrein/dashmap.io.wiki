@@ -62,10 +62,12 @@ dashmap.io
 # Dash app
 └───dashmap                       # Dash app folder
 │    └───assets                   # Static assets for The Dash app
+│    └───layouts                  # Defines the basic app layout
+│    └───callbacks                # Defines the basic app callbacks
 │   map.py                        # Initialises the Dash app inside flask
 │   map_callbacks.py              # Initialises the callbacks for Dash app 
 │   map_graphs.py                 # Initialises non-callback generated graphs for dash app
-│   map_layout.pyy                # Defines the basic app layout
+│   map_layout.pyy                # Initialises the basic app layout
 ```
 ---
 
